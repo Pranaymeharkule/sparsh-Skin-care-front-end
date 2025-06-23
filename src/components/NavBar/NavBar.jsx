@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { FaBars } from "react-icons/fa";
 import { FaUserCircle } from "react-icons/fa";
 import logo from "../../assets/logo.jpg";
+import AccountDropdown from "../AccountDropdown/AccountDropdown";
 
 const pages = ["Home", "Services", "About Us", "Doctors", "Contact", "Gallery"];
 
@@ -37,10 +38,11 @@ const Navbar = () => {
           <button className="bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-sm font-medium">
             Book Appointment
           </button>
-          <button className="border-2 border-[#1E1874] rounded-xl px-4 py-2 flex items-center gap-2 text-sm  font-medium">
+          <AccountDropdown/>
+          {/* <button className="border-2 border-[#1E1874] rounded-xl px-4 py-2 flex items-center gap-2 text-sm  font-medium">
             <FaUserCircle size={18} />
             Account
-          </button>
+          </button> */}
         </div>
 
         {/* Mobile menu button */}
