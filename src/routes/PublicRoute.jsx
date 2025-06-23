@@ -1,7 +1,8 @@
 /* eslint-disable react-hooks/rules-of-hooks */
 import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
-import Home from "../pages/modules/home/Home.jsx";
+import SkincareClinicPage from "../pages/modules/home/HomePage.jsx";
+import  LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
 
 const PublicRoute = () => {
   return (
@@ -14,9 +15,15 @@ const PublicRoute = () => {
       />
       {/* User Management  */}
       <Route
+        path=""
+        element={
+          <SkincareClinicPage />
+        }
+      />
+      <Route
         path="/"
         element={
-          <Home />
+           <LoginHomePage />
         }
       />
       {/* </Route> */}
