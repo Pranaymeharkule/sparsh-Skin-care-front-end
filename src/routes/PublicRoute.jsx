@@ -3,6 +3,7 @@ import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
 import SkincareClinicPage from "../pages/modules/home/HomePage.jsx";
 import  LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
+import "../index.css";
 
 const PublicRoute = () => {
   return (
@@ -15,13 +16,13 @@ const PublicRoute = () => {
       />
       {/* User Management  */}
       <Route
-        path=""
+        path="/"
         element={
           <SkincareClinicPage />
         }
       />
       <Route
-        path="/"
+        path="/home"
         element={
            <LoginHomePage />
         }
