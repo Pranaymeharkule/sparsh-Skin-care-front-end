@@ -4,11 +4,11 @@ import { CiLocationOn } from "react-icons/ci";
 
 const Footer = () => {
   return (
-    <footer className="bg-white text-black px-6 md:px-24 py-10">
+    <footer className="bg-white text-black px-6 md:px-24 pt-10 pb-14">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 gap-x-28 text-left text-sm md:text-base">
         {/* About Us (2 columns) */}
-        <div className=" ">
-          <h3 className="font-semibold text-lg mb-2">About us</h3>
+        <div className="flex flex-col justify-center ">
+          <h3 className="font-semibold text-lg mb-4">About us</h3>
           <p>
             Sparsh Skin & Hair clinic is situated in the heart of the city and
             has been providing outstanding services for almost a decade.
@@ -18,7 +18,7 @@ const Footer = () => {
         {/* Services (1 column) */}
 
         <div className=" ">
-          <h3 className="font-semibold text-lg mb-2">Services</h3>
+          <h3 className="font-semibold text-lg mb-4">Services</h3>
           <ul className="space-y-1">
             {[
               "Home",
@@ -30,7 +30,7 @@ const Footer = () => {
             ].map((item) => (
               <li
                 key={item}
-                className=" cursor-pointer mb-2"
+                className=" cursor-pointer mb-3"
               >
                 {item}
               </li>
@@ -46,7 +46,7 @@ const Footer = () => {
           <div className="mb-4">
             <h4 className="font-semibold mb-2">• Nagpur Branch</h4>
             <div className="flex items-center gap-2 not-first:mb-2">
-              <IoCallOutline className="text-base" />
+              <IoCallOutline className="text-base mr-1" />
               <span>7387-380-010</span>
             </div>
             <div className="flex items-start gap-2 mb-2 ">
@@ -62,10 +62,10 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-2">• Umred Branch</h4>
             <div className="flex items-center gap-2 mb-2 text-sm">
-              <IoCallOutline className="text-base" />
+              <IoCallOutline className="text-base mr-1" />
               <span>9767-970-112</span>
             </div>
-            <div className="flex items-start gap-2 mb-2 text-sm">
+            <div className="flex items-start gap-2 mb-2 text-base">
               <CiLocationOn className="text-xl" />
               <span>35, Bypass Square, Vikas Colony, Umred</span>
             </div>

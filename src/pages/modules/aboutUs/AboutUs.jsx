@@ -4,13 +4,13 @@ import img2 from "../../../assets/aboutUs/img2.png";
 import ellipse from "../../../assets/ellipse.png";
 import { MdOutlineStar } from "react-icons/md";
 
-const Home = () => {
+const aboutUs = () => {
   return (
-    <div className="px-4 md:px-12 lg:px-16 xl:px-0">
-      <section className="grid grid-cols-1 md:grid-cols-2 h-auto md:h-screen">
+    <div className="px-4 md:px-6 lg:px-12">
+      <section className="grid grid-cols-1 md:grid-cols-2 h-auto md:h-screen md:min-h-[650px]">
         {/* Left - Image with Ellipse */}
-        <div className="flex items-center justify-center relative py-10 md:py-0">
-          <div className="relative w-full max-w-md overflow-hidden">
+        <div className="flex items-center justify-center relative py-10 md:py-0 ">
+          <div className="relative w-full max-w-lg overflow-hidden">
             {/* Ellipse background */}
             <img
               src={ellipse}
@@ -24,7 +24,7 @@ const Home = () => {
 
         {/* Right - Text Content */}
         <div className="bg-[#FCEBE5] px-4 sm:px-6 md:px-10 py-10 flex items-center">
-          <div className="max-w-xl mx-auto text-left">
+          <div className="max-w-xl mx-auto text-left md:mt-28">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-black">
               Welcome To
             </h2>
@@ -32,7 +32,7 @@ const Home = () => {
               Sparsh Skin Clinic
             </h1>
 
-            <p className="text-base sm:text-lg mt-4 leading-relaxed text-gray-700">
+            <p className="text-lg sm:text-xl mt-4 leading-relaxed text-gray-700">
               We are known for the best treatment options for leprosy, veneral
               diseases and various other skin, nail and hair problems. We, at
               Sparsh clinic, aim to treat out with advanced technology at
@@ -43,8 +43,8 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="grid grid-cols-1 md:grid-cols-5 h-auto md:h-screen">
-        <div className="bg-[#FCEBE5] px-4 sm:px-6 md:px-8 py-10 flex items-center col-span-3">
+      <section className="grid grid-cols-1 md:grid-cols-5 h-auto md:h-screen md:min-h-[650px]">
+        <div className=" px-4 sm:px-6 md:px-8 py-10 flex items-center col-span-3">
           <div className="  text-left">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-black">
               Know Our Team
@@ -53,7 +53,7 @@ const Home = () => {
               Dr. Harsh Rewatkar
             </h1>
 
-            <p className="text-base sm:text-lg leading-relaxed text-gray-700">
+            <p className="text-lg sm:text-xl leading-relaxed text-gray-700">
               (MBBS, DVD)
             </p>
             <div className="flex text-white gap-10 mt-2">
@@ -83,10 +83,10 @@ const Home = () => {
         </div>
 
         {/* Left - Image with Ellipse */}
-        <div className="flex items-center justify-center relative py-10 md:py-0 col-span-2">
-          <div className="relative w-full max-w-md overflow-hidden">
+        <div className="flex items-end-safe relative py-10 md:py-0 col-span-2">
+          <div className="relative w-full max-w-lg overflow-hidden">
             {/* Foreground image */}
-            <img src={img2} alt="Main" className=" w-full z-10" />
+            <img src={img2} alt="Main" className="w-full z-10 max-h-full" />
           </div>
         </div>
       </section>
@@ -94,4 +94,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default aboutUs;

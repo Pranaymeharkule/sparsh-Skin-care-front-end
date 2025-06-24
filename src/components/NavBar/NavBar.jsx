@@ -3,6 +3,7 @@ import { FaBars } from "react-icons/fa";
 import { FaUserCircle } from "react-icons/fa";
 import logo from "../../assets/logo.jpg";
 import AccountDropdown from "../AccountDropdown/AccountDropdown";
+import MobileDropdown from "../mobileDropdown/mobileDropdown";
 
 const pages = ["Home", "Services", "About Us", "Doctors", "Contact", "Gallery"];
 
@@ -10,51 +11,55 @@ const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-transparent backdrop-blur-sm w-full fixed top-0 z-50 shadow-none mt-4">
-      <div className="max-w-7xl mx-auto px-4 sm:px-10 py-4 flex justify-between items-center">
+    <nav className="bg-transparent backdrop-blur-sm w-full fixed top-0 z-50 shadow-none mt-3 ">
+      <div className="max-w-[90rem] mx-auto px-4 lg:px-10 py-4 flex justify-between items-center">
         {/* Logo */}
-        <div className="flex items-center">
-          <img src={logo} alt="Logo" className="h-12 mr-2" />
+        <div className="mr-7 lg:mr-10 h-16">
+          <img src={logo} alt="Logo" className="h-16 w-auto" />
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex space-x-6">
-          {pages.map((page) => (
-            <button
-              key={page}
-              className={`text-base font-medium ${
-                page === "About Us"
-                  ? "text-black font-semibold"
-                  : "text-[#616161]"
-              } hover:text-black transition`}
-            >
-              {page}
-            </button>
-          ))}
-        </div>
+        <div className="hidden md:flex flex-1 justify-end gap-5 xl:gap-10 items-center">
+          {/* Navigation Links */}
+          <div className="flex gap-5 xl:gap-10">
+            {pages.map((page) => (
+              <button
+                key={page}
+                className={`text-lg font-medium cursor-pointer ${
+                  page === "About Us"
+                    ? "text-black font-semibold"
+                    : "text-[#616161]"
+                } hover:text-black transition`}
+              >
+                {page}
+              </button>
+            ))}
+          </div>
 
-        {/* Buttons */}
-        <div className="hidden md:flex gap-3 font-medium">
-          <button className="bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-sm font-medium">
-            Book Appointment
-          </button>
-          <AccountDropdown/>
-          {/* <button className="border-2 border-[#1E1874] rounded-xl px-4 py-2 flex items-center gap-2 text-sm  font-medium">
-            <FaUserCircle size={18} />
-            Account
-          </button> */}
+          {/* Buttons */}
+          <div className="flex gap-5 xl:gap-10 font-medium">
+            <button className="inline lg:hidden bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-base font-medium cursor-pointer">
+              Book Now
+            </button>
+
+            <button className="hidden lg:inline bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-base font-medium cursor-pointer">
+              Book Appointment
+            </button>
+            <AccountDropdown />
+          </div>
         </div>
 
         {/* Mobile menu button */}
-        <div className="md:hidden">
+        <MobileDropdown setMobileMenuOpen={setMobileMenuOpen} mobileDropdown={mobileMenuOpen} pages={pages} />
+        {/* <div className="md:hidden">
           <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             <FaBars size={22} className="text-[#616161]" />
           </button>
-        </div>
+        </div> */}
       </div>
 
       {/* Mobile Menu */}
-      {mobileMenuOpen && (
+      {/* {mobileMenuOpen && (
         <div className="md:hidden bg-white py-4 px-6 space-y-4">
           {pages.map((page) => (
             <div
@@ -78,7 +83,7 @@ const Navbar = () => {
             </button>
           </div>
         </div>
-      )}
+      )} */}
     </nav>
   );
 };

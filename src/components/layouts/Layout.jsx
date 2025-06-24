@@ -8,7 +8,7 @@ export default function Layout({ children }) {
     <div className="min-h-screen flex flex-col bg-[#FEEBE4]">
       <Header />
 
-      <main className="flex-grow px-2 md:px-6 py-4 mt-6">
+      <main className="flex-grow px-2 md:px-6 mt-7">
         {children || <Outlet />}
       </main>
 
