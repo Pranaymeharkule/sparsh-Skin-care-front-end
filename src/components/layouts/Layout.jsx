@@ -1,10 +1,18 @@
 import React from "react";
+import { Outlet } from "react-router-dom";
+import Header from "./Header";
+import Footer from "./Footer";
 
-const Layout = () => {
-
+export default function Layout({ children }) {
   return (
-  <div>layout</div>
-  );
-};
+    <div className="min-h-screen flex flex-col bg-[#FEEBE4]">
+      <Header />
 
-export default Layout;
+      <main className="flex-grow px-2 md:px-6 mt-7">
+        {children || <Outlet />}
+      </main>
+
+      <Footer />
+    </div>
+  );
+}

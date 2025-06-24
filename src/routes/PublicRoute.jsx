@@ -1,35 +1,45 @@
 /* eslint-disable react-hooks/rules-of-hooks */
+import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
 import SkincareClinicPage from "../pages/modules/home/HomePage.jsx";
 import  LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
-import "../index.css";
-
+import AboutUs from "../pages/modules/aboutUs/AboutUs.jsx";
+import Layout from "../components/layouts/Layout.jsx";
+import DoctorProfilePage from "../pages/modules/home/DoctorDeckstop.jsx";
+import GalleryPage from "../pages/modules/home/GallaryDeckstop.jsx";
 const PublicRoute = () => {
   return (
     <Routes>
-      <Route
-        path="/login"
+       
+        <Route path="/login" element={<Login />} />
+      <Route element={<Layout />}>
+        <Route path="/aboutUs" element={<AboutUs />} />
+         <Route
+        path="/home"
         element={
-          <Login />
-        }
-      />
-      {/* User Management  */}
-      <Route
+           <LoginHomePage />}/>
+            <Route
         path="/"
         element={
           <SkincareClinicPage />
         }
       />
-      <Route
-        path="/home"
+        <Route
+        path="DoctorProfile"
         element={
-           <LoginHomePage />
+          <DoctorProfilePage />
         }
       />
-      {/* </Route> */}
+      <Route
+        path="/Gallery"
+        element={
+          <GalleryPage/>
+        }
+      />
+      </Route>
     </Routes>
-  )
+  );
 };
 
 export default PublicRoute;

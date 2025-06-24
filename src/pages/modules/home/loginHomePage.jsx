@@ -17,9 +17,9 @@ const services = [
 
 export default function SkincareClinicPage() {
   return (
-    <div className="bg-pink-50 min-h-screen font-sans p-4 md:p-10">
+    <div className="bg-transparent backdrop-blur-sm min-h-screen font-sans p-4 mt-20 md:p-10">
       {/* Hero Section */}
-   <section className="bg-[#dab6c4] rounded-xl flex flex-col-reverse md:flex-row items-center ml-20 md:items-stretch justify-between min-h-[500px]  overflow-hidden">
+   <section className="bg-[#dab6c4] rounded-xl flex flex-col-reverse md:flex-row items-center md:items-stretch justify-between min-h-[500px]  overflow-hidden">
   {/* Left: Text Content */}
   <div className="md:w-1/2 w-full text-white flex flex-col justify-center items-center text-center px-6 py-10 sm:px-8 md:px-10">
 
@@ -46,11 +46,11 @@ export default function SkincareClinicPage() {
   </div>
 
   {/* Right: Hero Image */}
-  <div className="md:w-1/2 w-full h-[300px] md:h-auto md:flex md:justify-end">
+  <div className="md:w-full ml-0 w-full h-[300px] md:h-auto md:flex md:justify-end">
     <img
       src="image1.png"
       alt="Skincare"
-      className="w-full h-full object-cover md:w-full md:h-full rounded-t-xl md:rounded-t-none md:rounded-tr-xl md:rounded-br-xl transform -scale-x-100"
+      className="w-full h-full object-cover  md:w-full md:h-full rounded-t-xl md:rounded-t-none md:rounded-tr-xl md:rounded-br-xl transform -scale-x-100"
     />
   </div>
 </section>
@@ -71,19 +71,21 @@ export default function SkincareClinicPage() {
       className="bg-[#B49190] rounded-2xl overflow-hidden text-white hover:shadow-lg transition-all"
     >
       {/* Title bar */}
-      <div className="flex justify-between items-center px-4 py-3">
+      <div className="flex  items-center px-4 py-3">
         <h3 className="text-xl sm:text-2xl font-semibold">{service.title}</h3>
-        <span className="text-2xl sm:text-2xl ">↗</span>
+<span className="text-2xl px-3 sm:text-2xl w-bold size-[32px]">↗</span>
+
       </div>
 
       {/* Image section with visible side gap */}
-      <div className="bg-[#FEEBE4] h-64 flex ml-5 mr-5 mb-5 mt-5  rounded-2xl items-center justify-center">
-        <img
-          src={service.image}
-          alt={service.title}
-          className=" h-auto object-contain mx-auto"
-        />
-      </div>
+      <div className="bg-[#FEEBE4] h-64 flex ml-5 mr-5 mb-5 mt-5 rounded-2xl items-center justify-center overflow-hidden">
+  <img
+    src={service.image}
+    alt={service.title}
+    className="max-h-56 max-w-full h-auto w-auto object-contain mx-auto"
+  />
+</div>
+
     </div>
   ))}
 </div>
