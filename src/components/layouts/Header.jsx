@@ -13,7 +13,7 @@ export default function Header() {
   };
 
   return (
-    <header className="flex items-center px-6 md:px-6">
+    <header className="flex items-center px-3 md:px-6">
       <Navbar />
     </header>
   );

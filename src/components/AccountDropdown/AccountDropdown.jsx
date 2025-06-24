@@ -21,7 +21,7 @@ const AccountDropdown = () => {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setOpen(!open)}
-        className="border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer"
+        className="border-0 lg:border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer"
       >
         {/* <FaUserCircle size={18} /> */}
         <img src={account_svg} alt="Account Icon" className="" />
