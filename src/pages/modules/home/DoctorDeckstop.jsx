@@ -2,9 +2,9 @@ import React from 'react';
 
 const DoctorProfilePage = () => {
   return (
-   <div className="max-w-5xl mx-auto bg-transparent justify-content backdrop-blur-sm p-6 rounded-xl gap-5 mt-25 mb-30 flex flex-col md:flex-row ">
+   <div className="max-w-5xl mx-auto bg-transparent justify-content backdrop-blur-sm p-6 rounded-xl gap-5 mb-20 mb-30 flex flex-col md:flex-row ">
   {/* Image - 50% on md+ screens */}
-  <div className="w-full flex justify-center mb-10 items-center">
+  <div className="w-full flex justify-center items-center">
     <img
       src="/image5.png" // Replace with actual image path
       alt="Dr. Harshal Rewatkar"
