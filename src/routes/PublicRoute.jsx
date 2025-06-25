@@ -27,7 +27,7 @@ const PublicRoute = () => {
         }
       />
         <Route
-        path="DoctorProfile"
+        path="doctors"
         element={
           <DoctorProfilePage />
         }

@@ -45,11 +45,11 @@ export default function SkincareClinicPage() {
   </div>
 
   {/* Right: Hero Image */}
-  <div className="sm:w-/2 w-full h-[300px]  ml- sm:h-auto flex justify-center items-center">
+  <div className="sm:w-/2 w-full h-[300px]  ml-20 sm:h-auto flex justify-center items-center">
     <img
       src="face1.png"
       alt="Skincare"
-      className="item-center   h-full pl-  rounded-t-xl sm:rounded-t-none sm:rounded-tr-xl sm:rounded-br-xl transform -scale-x-100"
+      className="item-center   h-full pl-  ml-14 rounded-t-xl sm:rounded-t-none sm:rounded-tr-xl sm:rounded-br-xl transform -scale-x-100"
     />
   </div>
 </section>
@@ -64,30 +64,34 @@ export default function SkincareClinicPage() {
         <p className="text-gray-600 mt-2 max-w-85 mx-auto">
           Comprehensive dermatological and cosmetic treatments tailored to your unique needs
         </p>
-<div className="flex flex-wrap justify-center gap-6 mt-8 max-w-6xl mx-auto">
+<div className="flex flex-wrap  mt-20  -mx-2">
   {services.map((service, index) => (
     <div
       key={index}
-      className={`bg-[#B49190] rounded-2xl  sm:w-[48%] overflow-hidden text-white hover:shadow-lg transition-all 
-        ${index < 2 ? "w-full sm:w-[48%]" : "w-full sm:w-[48%] sm:mx-auto"}`}
+      className="w-full sm:w-1/2 lg:w-1/3 px-2 mb-4"
     >
-      {/* Title bar */}
-      <div className="flex items-center px-4 py-3">
-        <h3 className="text-xl sm:text-2xl font-semibold">{service.title}</h3>
-        <span className="text-2xl px-3 sm:text-2xl  size-[32px]">↗</span>
-      </div>
+      <div
+        className="bg-[#B49190] rounded-2xl text-white overflow-hidden hover:shadow-lg transition-all "
+      >
+        {/* Title bar */}
+        <div className="flex items-center  gap-15 px-4 py-3">
+          <h3 className="text-xl sm:text-2xl font-semibold">{service.title}</h3>
+          <span className="text-2xl px-3 sm:text-2xl size-[32px]">↗</span>
+        </div>
 
-      {/* Image section */}
-      <div className="bg-[#FEEBE4] h-64 flex mx-5 mb-5 mt-5 rounded-2xl items-center justify-center overflow-hidden">
-        <img
-          src={service.image}
-          alt={service.title}
-          className="max-h-56 max-w-full h-auto w-auto object-contain mx-auto"
-        />
+        {/* Image section */}
+        <div className="bg-[#FEEBE4] h-64 flex mx-5 mb-5 mt-5 rounded-2xl items-center justify-center overflow-hidden">
+          <img
+            src={service.image}
+            alt={service.title}
+            className="max-h-56 max-w-full h-auto w-auto object-contain mx-auto"
+          />
+        </div>
       </div>
     </div>
   ))}
 </div>
+
 
 
 

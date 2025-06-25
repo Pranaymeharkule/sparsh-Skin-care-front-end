@@ -45,7 +45,7 @@ const GalleryPage = () => {
           {testimonials.map((t, index) => (
             <div
               key={index}
-              className="bg-white p-6 h-58 rounded-xl shadow-sm hover:shadow-md transition"
+              className="bg-white p-6  rounded-xl shadow-sm hover:shadow-md transition"
             >
               <p className="text-sm text-gray-700 mb-4 italic">
                 “Skin care isn’t luxury; it’s your daily commitment to nurturing your unique beauty.”

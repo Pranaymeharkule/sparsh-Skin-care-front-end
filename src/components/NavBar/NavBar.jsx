@@ -1,15 +1,26 @@
 import React, { useState } from "react";
-import { FaBars } from "react-icons/fa";
-import { FaUserCircle } from "react-icons/fa";
+import { useLocation } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import logo from "../../assets/logo.jpg";
 import AccountDropdown from "../AccountDropdown/AccountDropdown";
 import MobileDropdown from "../mobileDropdown/mobileDropdown";
+import { useAuth } from "../../context/AuthContext";
 
-const pages = ["Home", "Services", "About Us", "Doctors", "Contact", "Gallery"];
+// const pages = ["Home", "Services", "About Us", "Doctors", "Contact", "Gallery"];
+const pages = [
+  { name: "Home", path: "/" },
+  { name: "Services", path: "/services" },
+  { name: "About Us", path: "/aboutUs" },
+  { name: "Doctors", path: "/doctors" },
+  { name: "Contact", path: "/contact" },
+  { name: "Gallery", path: "/gallery" },
+];
 
 const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [loggedIn, setLoggedIn] = useState(false);
+  const { isLoggedIn, openAuthModal } = useAuth();
+  const navigate = useNavigate();
+  const location = useLocation();
 
   return (
     <nav className="bg-transparent backdrop-blur-sm w-full block md:fixed top-0 z-50 shadow-none mt-3 ">
@@ -25,20 +36,21 @@ const Navbar = () => {
           <div className="hidden md:flex gap-3 md:gap-5 xl:gap-8">
             {pages.map((page) => (
               <button
-                key={page}
+                key={page.name}
                 className={`text-lg font-medium cursor-pointer ${
-                  page === "About Us"
+                  location.pathname === page.path
                     ? "text-black font-semibold"
-                    : "text-[#616161]"
+                    : "text-[#616161] hover:text-black"
                 } hover:text-black transition`}
+                onClick={() => navigate(page.path)}
               >
-                {page}
+                {page.name}
               </button>
             ))}
           </div>
 
           {/* Buttons */}
-          {loggedIn ? (
+          {isLoggedIn ? (
             <div className="flex gap-5  md:gap-3 xl:gap-8 font-medium mr-5 md:mr-10">
               <button className=" bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-base font-medium cursor-pointer">
                 <span className="inline lg:hidden"> Book Now</span>
@@ -48,10 +60,16 @@ const Navbar = () => {
             </div>
           ) : (
             <div className="grid grid-cols-2 gap-3 md:gap-5 xl:gap-8 font-medium mr-5 md:mr-10">
-              <button className=" bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-base font-medium cursor-pointer">
+              <button
+                className=" bg-[#1E1874] text-white rounded-xl px-4 py-2 hover:bg-[#11116c] text-base font-medium cursor-pointer"
+                onClick={() => openAuthModal("login")}
+              >
                 Login
               </button>
-              <button className=" border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer">
+              <button
+                className=" border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer"
+                onClick={() => openAuthModal("register")}
+              >
                 SignUp
               </button>
             </div>
