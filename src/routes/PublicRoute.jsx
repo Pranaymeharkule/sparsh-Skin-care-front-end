@@ -8,6 +8,7 @@ import AboutUs from "../pages/modules/aboutUs/AboutUs.jsx";
 import Layout from "../components/layouts/Layout.jsx";
 import DoctorProfilePage from "../pages/modules/home/DoctorDeckstop.jsx";
 import GalleryPage from "../pages/modules/home/GallaryDeckstop.jsx";
+import Services from "../pages/modules/home/Services.jsx";
 const PublicRoute = () => {
   return (
     <Routes>
@@ -35,6 +36,12 @@ const PublicRoute = () => {
         path="/Gallery"
         element={
           <GalleryPage/>
+        }
+      />
+       <Route
+        path="/Services"
+        element={
+          <Services/>
         }
       />
       </Route>
