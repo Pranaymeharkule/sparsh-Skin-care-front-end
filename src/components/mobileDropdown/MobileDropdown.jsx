@@ -34,11 +34,11 @@ const MobileDropdown = ({ setMobileMenuOpen, mobileMenuOpen, pages }) => {
             {/* Navigation Pages */}
             {pages.map((page) => (
               <li
+              key={page.name}
                 className="px-4 py-1 cursor-pointer bg-[#FEEBE4] hover:bg-[#FFD0D0] mb-1 rounded-md"
-                key={page}
                 onClick={() => setMobileMenuOpen(false)}
               >
-                {page}
+                {page.name}
               </li>
             ))}
           </ul>

@@ -31,7 +31,7 @@ const aboutUs = () => {
           </h1>
         </div>
 
-        <div className="col-span-2 md:col-span-1 text-lg sm:text-xl  mt-4 leading-relaxed text-gray-700 flex flex-col items-start justify-start">
+        <div className="col-span-2 md:col-span-1 text-lg sm:text-xl mt-4 leading-relaxed text-gray-700 flex flex-col items-start justify-start">
           <h2 className="flex md:hidden font-bold">About Us</h2>
           <p className="text-left">
             We are known for the best treatment options for leprosy, veneral

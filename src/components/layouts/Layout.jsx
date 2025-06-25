@@ -1,7 +1,6 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
-import Header from "./Header";
-import Footer from "./Footer";
+import Header from "./Header"; 
 
 export default function Layout({ children }) {
   return (
@@ -11,8 +10,7 @@ export default function Layout({ children }) {
       <main className="flex-grow px-3 md:px-6 mt-0 md:mt-7">
         {children || <Outlet />}
       </main>
-
-      <Footer />
+ 
     </div>
   );
 }
