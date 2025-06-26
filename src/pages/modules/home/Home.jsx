@@ -1,13 +1,13 @@
 import React from 'react';
-import OtpPage from '../../../components/layouts/OtpPage'
-import Register from '../../../components/layouts/Register'
-import Login from '../../../components/layouts/Login'
-
+import BookAnAppoinment from '../customer/BookAnAppoinment';
+import ContactUs from '../customer/ContactUs'
+import MyAppoinment from '../customer/MyAppointment'
 const Home = () => {
   return (
-    <div className="text-xl font-semibold  shadow-md p-6 rounded-lg">
-     
-     
+    <div className="">
+    <MyAppoinment/>
+    <BookAnAppoinment/>
+    <ContactUs/>
     </div>
   );
 };
