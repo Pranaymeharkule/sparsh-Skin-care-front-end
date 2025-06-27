@@ -23,7 +23,7 @@ const Navbar = () => {
   const location = useLocation();
 
   return (
-    <nav className="bg-transparent backdrop-blur-sm w-full block md:fixed top-0 z-50 shadow-none mt-3 ">
+    <nav className="bg-transparent backdrop-blur-sm w-full z-50 shadow-none mt-3 ">
       <div className="max-w-[90rem] mx-auto px-4 lg:px-10 py-4 flex justify-between items-center">
         {/* Logo */}
         <div className="mr-7 lg:mr-10 h-16">
@@ -68,6 +68,7 @@ const Navbar = () => {
               </button>
               <button
                 className=" border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer"
+                // onClick={() => openAuthModal("verifyOtp")}
                 onClick={() => openAuthModal("register")}
               >
                 SignUp

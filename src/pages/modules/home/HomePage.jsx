@@ -21,11 +21,11 @@ const services = [
 
 export default function SkincareClinicPage() {
   return (
-    <div className="bg-transparent backdrop-blur-sm min-h-screen p-4 mt-20 px-3 md:px-6 mx-12">
+    <div className="min-h-screen p-4 mb-20 px-3 md:px-6 mx-12">
       {/* Hero Section */}
       <section className="relative bg-[#dab6c4] rounded-xl flex flex-col-reverse md:flex-row items-center md:items-stretch justify-between md:min-h-[35rem]  overflow-hidden px-4 lg:px-10">
         {/* Left: Text Content */}
-        <div className="w-full md:w-1/2 text-white flex flex-col justify-center px-6 py-10 sm:px-8 md:px-10 text-left">
+        <div className="relative z-20  w-full md:w-1/2 text-white flex flex-col justify-center px-6 py-10 sm:px-8 md:px-10 text-left">
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-semibold text-[#1E1874]">
             Aspects Defines Good
           </h2>
@@ -51,23 +51,19 @@ export default function SkincareClinicPage() {
 
         {/* Right: Hero Image */}
         <div
-          className=" 1absolute top-0 right-0 w-1/2 h-full transform -scale-x-100 z-0"
+          className="absolute inset-0 bg-cover bg-center z-0 transform -scale-x-100"
           style={{
             backgroundImage: `url(${img1})`,
-            backgroundSize: "cover",
-            backgroundRepeat: "no-repeat",
-            backgroundPosition: "center",
           }}
         ></div>
-        {/* <div
-          className="hidden md:block absolute top-0 right-0 w-1/2 h-full transform -scale-x-100"
-          style={{
-            backgroundImage: `url(${img1})`,
-            backgroundSize: "cover",
-            backgroundRepeat: "no-repeat",
-            backgroundPosition: "",
-          }}
-        ></div> */}
+        {/* Right: Hero Image */}
+        {/* <div className="relative w-full md:w-1/2 h-64 md:h-auto">
+          <img
+            src={img1}
+            alt="Skincare"
+            className="absolute top-0 right-0 w-full h-full object-cover transform -scale-x-100"
+          />
+        </div> */}
       </section>
 
       {/* Services Section */}

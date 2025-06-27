@@ -5,8 +5,7 @@ const MobileDropdown = ({ setMobileMenuOpen, mobileMenuOpen, pages }) => {
   const dropdownRef = useRef();
 
   useEffect(() => {
-    const handleClickOutside = (event) => {
-      console.log(event.target);
+    const handleClickOutside = (event) => { 
       if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
         setMobileMenuOpen(false);
       }
