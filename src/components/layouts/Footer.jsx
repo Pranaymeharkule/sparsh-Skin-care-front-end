@@ -1,10 +1,77 @@
-import React from 'react';
+import React from "react";
+import { IoCallOutline } from "react-icons/io5";
+import { CiLocationOn } from "react-icons/ci";
 
 const Footer = () => {
   return (
-    <div className="fixed bottom-0 w-full bg-white shadow-md p-4 text-center text-lg">
-      Footer
-    </div>
+    <footer className="bg-white text-black px-6 md:px-16 lg:px-24 pt-10  md:pb-10">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 gap-x-16 lg:gap-x-28 text-left  md:text-base">
+        {/* About Us (2 columns) */}
+        <div className="flex flex-col justify-center ">
+          <h3 className="font-semibold text-lg mb-4">About us</h3>
+          <p>
+            Sparsh Skin & Hair clinic is situated in the heart of the city and
+            has been providing outstanding services for almost a decade.
+          </p>
+        </div>
+
+        {/* Services (1 column) */}
+
+        <div className=" ">
+          <h3 className="font-semibold text-lg mb-4">Services</h3>
+          <ul className="md:space-y-1 flex md:block gap-x-4 md:gap-x-8 flex-wrap">
+            {[
+              "Home",
+              "About Us",
+              "Book an Appointment",
+              "Our Services",
+              "Gallery",
+              "Contact Page",
+            ].map((item) => (
+              <li key={item} className="cursor-pointer mb-3 mb-3">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Our Branches (2 columns) */}
+        <div className=" ">
+          <h3 className="font-semibold text-lg mb-2">Our Branches</h3>
+
+          <div className="grid grid-cols-2 md:grid-cols-1 gap-x-8 md:gap-x-0">
+            {/* Nagpur */}
+            <div className="mb-4">
+              <h4 className="font-semibold mb-2">• Nagpur Branch</h4>
+              <div className="flex items-center gap-2 not-first:mb-2">
+                <IoCallOutline className="text-base mr-1" />
+                <span>7387-380-010</span>
+              </div>
+              <div className="flex items-start gap-2 mb-2 ">
+                <CiLocationOn className="text-xl" />
+                <span>
+                  Reshim Bagh Chowk, Siraspeth, <br />
+                  Nagpur, Maharashtra 440024
+                </span>
+              </div>
+            </div>
+
+            {/* Umred */}
+            <div>
+              <h4 className="font-semibold mb-2">• Umred Branch</h4>
+              <div className="flex items-center gap-2 mb-2 ">
+                <IoCallOutline className="text-base mr-1" />
+                <span>9767-970-112</span>
+              </div>
+              <div className="flex items-start gap-2 mb-2 text-base">
+                <CiLocationOn className="text-xl" />
+                <span>35, Bypass Square, Vikas Colony, Umred</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
   );
 };
 

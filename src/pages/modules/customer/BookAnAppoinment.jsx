@@ -5,10 +5,10 @@
 
   export default function BookAnAppoinment(){
     return (
-      <div style={{ backgroundImage: `url(${BGImage})` }}  className="min-h-screen w-screen bg-cover   px-4 py-10 flex flex-col items-center">
+      <div  className=" w-screen bg-cover   py-10 flex flex-col items-center">
         <h1 className="text-3xl font-bold mb-6 text-center">Book An Appointment</h1>
 
-        <div className="w-full max-w-5xl grid gap-6 grid-cols-1 lg:grid-cols-2 items-stretch p-4">
+        <div className="w-full max-w-5xl grid gap-16 grid-cols-1  lg:grid-cols-2 items-stretch p-4">
           <div className="space-y-4 w-full md:my-22">
             <div className="bg-white text-md p-4 rounded-lg shadow md:text-2xl font-medium text-left">
               <p>
@@ -23,7 +23,7 @@
             </div>
           </div>
 
-          <div className="p-2">
+          <div className="p-2  ">
             <StepProgress />
             <Calendar />
           </div>
@@ -128,15 +128,15 @@
     const firstDay = (daysInMonth[0].getDay() + 6) % 7;  
 
     return (
-      <div className="bg-white p-6 rounded-xl shadow w-full">
+      <div className="bg-[#FEEBE4] p-6 shadow-[-15px_10px_15px_-5px_rgba(0,0,0,0.3),0_15px_5px_-5px_rgba(0,0,0,0.3)] rounded-xl  w-full">
         <label className="block mb-2 text-left text-xl font-semibold text-gray-700">City</label>
-        <select className="w-full mb-6 border border-[#ea4b7c] rounded px-3 py-2 text-md text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ea4b7c]">
+        <select className="w-full mb-6 border border-[#ea4b7c] rounded px-3 py-2 text-md text-gray-500 bg-white focus:outline-none focus:ring-2 focus:ring-[#ea4b7c]">
           <option>Select City</option>
           <option>Nagpur</option>
           <option>Umred</option>
         </select>
 
-        <div className="border border-[#ea4b7c] rounded-[20px] p-4">
+        <div className="border bg-white border-[#ea4b7c] rounded-[20px] p-4">
           <label className="text-left block mb-2 font-semibold text-xl text-gray-700">Select Date</label>
 
           <div className="border border-[#ea4b7c] rounded-[10px] px-4 py-2 flex justify-between items-center mb-4">

@@ -1,36 +1,64 @@
 /* eslint-disable react-hooks/rules-of-hooks */
+import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
-import Home from "../pages/modules/home/Home.jsx";
-import BookAnAppoinment from "../pages/modules/customer/BookAnAppoinment.jsx";
-import ContactUs from "../pages/modules/customer/ContactUs.jsx";
-import MyAppoinment from "../pages/modules/customer/MyAppointment.jsx";
-import Appointmentmanager from "../pages/modules/customer/AppointmentManager.jsx";
-
+import SkincareClinicPage from "../pages/modules/home/HomePage.jsx";
+import  LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
+import AboutUs from "../pages/modules/aboutUs/AboutUs.jsx";
+import Layout from "../components/layouts/Layout.jsx";
+import DoctorProfilePage from "../pages/modules/home/DoctorDeckstop.jsx";
+import GalleryPage from "../pages/modules/home/GallaryDeckstop.jsx";
+import Services from "../pages/modules/home/Services.jsx";
+import BookAnAppointment from '../pages/modules/customer/BookAnAppoinment.jsx'
+import ContactUs from '../pages/modules/customer/ContactUs.jsx'
+import MyAppointment from '../pages/modules/customer//MyAppointment.jsx'
+import AppointmentManager from "../pages/modules/customer/AppointmentManager.jsx";
 const PublicRoute = () => {
   return (
     <Routes>
-      <Route
-        path="/login"
+       
+        <Route path="/login" element={<Login />} />
+      <Route element={<Layout />}
+      >
+        <Route path="/aboutUs" element={<AboutUs />} />
+         <Route
+        path="/home"
         element={
-          <Login />
-        }
-      />
-      {/* User Management  */}
-      <Route
+           <LoginHomePage />}/>
+            <Route
         path="/"
         element={
-          <Home />
+          <SkincareClinicPage />
+        }
+      />
+        <Route
+        path="doctors"
+        element={
+          <DoctorProfilePage />
         }
       />
       <Route
+        path="/Gallery"
+        element={
+          <GalleryPage/>
+        }
+      />
+       <Route
+        path="/Services"
+        element={
+          <Services/>
+        }
+      />
+
+      
+       <Route
         path="/bookanappointment"
         element={
-          <BookAnAppoinment />
+          <BookAnAppointment />
         }
       />
       <Route
-        path="/contactUs"
+        path="/contact"
         element={
           <ContactUs />
         }
@@ -38,18 +66,19 @@ const PublicRoute = () => {
       <Route
         path="/myappointment"
         element={
-          <MyAppoinment/>
+          <MyAppointment/>
         }
       />
       <Route
         path="/appointmentmanager"
         element={
-          <Appointmentmanager/>
+          <AppointmentManager/>
         }
       />
-      {/* </Route> */}
+      </Route>
+
     </Routes>
-  )
+  );
 };
 
 export default PublicRoute;

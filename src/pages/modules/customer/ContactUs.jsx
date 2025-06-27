@@ -104,7 +104,7 @@ function ContactForm() {
       <div className="w-full">
       <div
         className="bg-[#FEEBE4] rounded-xl p-4 md:p-6 w-full max-w-md mx-auto
-                   shadow-[-5px_0_5px_-5px_rgba(0,0,0,0.3),0_5px_5px_-5px_rgba(0,0,0,0.3)]"
+                   shadow-[-15px_10px_15px_-5px_rgba(0,0,0,0.3),0_15px_5px_-5px_rgba(0,0,0,0.3)]"
       >
         <form className="space-y-4">
           <div>

@@ -1,11 +1,21 @@
-import React from 'react';
+import React from "react";
+import { FiMenu } from "react-icons/fi";
+import { useNavigate } from "react-router-dom"; // 👈 import this
+import { FaRegBell } from "react-icons/fa6";
+import { FaRegUserCircle, FaChevronDown, FaUserCircle } from "react-icons/fa";
+import Navbar from "../NavBar/NavBar";
 
-const Header = () => {
+export default function Header() {
+  const navigate = useNavigate();
+
+  const handleProfileClick = () => {
+    navigate("/profile");
+  };
+
   return (
-    <div className="fixed top-0 w-full bg-white shadow-md p-4 text-center text-lg font-semibold">
-      Header
-    </div>
+    <header className="flex items-center px-3 md:px-6">
+      <Navbar />
+    </header>
   );
-};
-
-export default Header;
+}
+ 
