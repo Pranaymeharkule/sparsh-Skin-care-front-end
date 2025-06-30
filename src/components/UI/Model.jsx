@@ -15,13 +15,10 @@ const Modal = ({ children }) => {
 
   return (
     <div
-      className="fixed inset-0 z-[9999] flex items-center justify-center bg-[rgba(0,0,0,0.7)]"
-
+      className="fixed inset-0 z-[999] flex items-center justify-center bg-[rgba(0,0,0,0.7)]"
       onMouseDown={handleClickOutside}
     >
-      <div ref={contentRef}>
-        {children}
-      </div>
+      <div ref={contentRef}>{children}</div>
     </div>
   );
 };

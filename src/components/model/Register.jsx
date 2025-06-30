@@ -78,10 +78,10 @@ export default function Register({
           Get OTP
         </button>
 
-        <p className="text-center">
+        <p className="text-center text-sm">
           Already have an Account?{" "}
           <span
-            className="text-[#1E1874] font-bold cursor-pointer"
+            className="text-[#1E1874] font-semibold cursor-pointer"
             onClick={() => openAuthModal("login")}
           >
             Log In

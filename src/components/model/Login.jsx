@@ -43,10 +43,10 @@ export default function Login({
         >
           Get OTP
         </button>
-        <p className="text-center ">
+        <p className="text-center text-sm">
           Don`t have an account?{" "}
           <span
-            className="text-[#1E1874] font-bold cursor-pointer"
+            className="text-[#1E1874] font-semibold cursor-pointer"
             onClick={() => openAuthModal("register")}
           >
             Sign Up

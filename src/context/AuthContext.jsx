@@ -1,32 +1,27 @@
 import React from "react";
 import { createContext, useContext, useState, useEffect } from "react";
+import { authState } from "../state/authenticatedState/authenticatedState";
+import { useRecoilValue } from "recoil";
 
 const AuthContext = createContext();
 
-export const AuthProvider = ({ children }) => {
-  const [user, setUser] = useState(null); // `null` = not logged in
+export const AuthProvider = ({ children }) => { 
   const [authModalOpen, setAuthModalOpen] = useState(false);
-  const [modalView, setModalView] = useState("login"); // or 'register', 'otp'
-
+  const [modalView, setModalView] = useState("login");
+  const isAuthenticated = useRecoilValue(authState).isAuthenticated;
+  
   const openAuthModal = (view = "login") => {
     setModalView(view);
     setAuthModalOpen(true);
   };
 
   const closeAuthModal = () => setAuthModalOpen(false);
-
-  // Optional: load user from localStorage or cookie
-  useEffect(() => {
-    const storedUser = localStorage.getItem("user");
-    if (storedUser) setUser(JSON.parse(storedUser));
-  }, []);
+ 
 
   return (
     <AuthContext.Provider
       value={{
-        user,
-        setUser,
-        isLoggedIn: !!user,
+        isLoggedIn: isAuthenticated,
         authModalOpen,
         modalView,
         openAuthModal,

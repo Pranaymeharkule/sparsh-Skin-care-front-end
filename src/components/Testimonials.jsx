@@ -10,14 +10,14 @@ const Testimonials = ({ testimonials }) => {
   useEffect(() => {
     const updateCardWidth = () => {
       if (scrollRef.current?.firstChild) {
-        setCardWidth(scrollRef.current.firstChild.offsetWidth + 24); // include gap
+        setCardWidth(scrollRef.current.firstChild.offsetWidth + 24);
       }
     };
 
     updateCardWidth();
     window.addEventListener("resize", updateCardWidth);
     return () => window.removeEventListener("resize", updateCardWidth);
-  }, []);
+  }, [testimonials]);
 
   const handleScroll = (direction) => {
     if (scrollRef.current) {
@@ -29,7 +29,7 @@ const Testimonials = ({ testimonials }) => {
   };
 
   return (
-    <section className="max-w-6xl mx-auto mt-16 px-4">
+    <section className="max-w-6xl mx-auto mt-16">
       <h2 className="text-3xl font-bold text-center mb-8">Testimonials</h2>
 
       <div className="relative">

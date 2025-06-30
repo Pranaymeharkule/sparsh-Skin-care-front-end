@@ -11,43 +11,43 @@ import { isValidName, isValidPhone } from "../../utils/validator/validator.js";
 import useFetch from "../../hooks/useFetch.js";
 
 const AuthModal = () => {
-  const { modalView, openAuthModal } = useAuth();
+  const { modalView, openAuthModal, closeAuthModal } = useAuth();
   const [fetchData] = useFetch();
   const { userLogin, userLoginVerifyOtp, loading } = useLogin();
-  const [localLoading, setLocalLoading] = useState(false);
-  const [phoneNumber, setPhoneNumber] = useState("7020960639");
+  const [localLoading, setLocalLoading] = useState(false); 
   const [rememberMe, setRememberMe] = useState(false);
   const [otp, setOtp] = useState("");
   const [resendTimer, setResendTimer] = useState(3);
 
-  const [formRegisterData, setFormRegisterData] = useState({
+  const [formData, setFormData] = useState({
     fullName: "",
     gender: "",
     phoneNumber: "",
   });
 
   const handleLogin = () => {
-    if (!phoneNumber) {
+    if (!formData.phoneNumber) {
       toast.error("Enter your Phone Number");
       return;
     }
-    userLogin({ phoneNumber });
+    userLogin({ phoneNumber:formData.phoneNumber });
     openAuthModal("verifyLoginOtp");
   };
 
   const handleLoginSubmitOtp = () => {
-    if (!phoneNumber) {
+    if (!formData.phoneNumber) {
       toast.error("Enter your Phone Number");
       return;
     }
-    userLoginVerifyOtp({ phoneNumber, otp, rememberMe });
+    userLoginVerifyOtp({ phoneNumber:formData.phoneNumber, otp, rememberMe });
     setOtp("");
-    openAuthModal("");
+    resetFormData();
+    closeAuthModal();
   };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormRegisterData((prev) => ({
+    setFormData((prev) => ({
       ...prev,
       [name]: value,
     }));
@@ -56,19 +56,23 @@ const AuthModal = () => {
   const handleRegister = async (e) => {
     e.preventDefault();
 
-    if (!formRegisterData.fullName) {
+    if (!formData.fullName) {
       toast.error("Please enter a name.");
       return;
     }
-    if (!isValidName(formRegisterData.fullName)) {
+    if (!formData.gender) {
+      toast.error("Please select your gender.");
+      return;
+    }
+    if (!isValidName(formData.fullName)) {
       toast.error("Please enter a valid name.");
       return;
     }
-    if (!formRegisterData.phoneNumber) {
+    if (!formData.phoneNumber) {
       toast.error("Please enter a mobile number.");
       return;
     }
-    if (!isValidPhone(formRegisterData.phoneNumber)) {
+    if (!isValidPhone(formData.phoneNumber)) {
       toast.error("Please enter a valid 10-digit mobile number.");
       return;
     }
@@ -79,7 +83,7 @@ const AuthModal = () => {
       const res = await fetchData({
         url: `${conf.authUrl}/register`,
         method: "POST",
-        data: formRegisterData,
+        data: formData,
       });
       console.log(res);
       if (res.success) {
@@ -109,7 +113,7 @@ const AuthModal = () => {
       const res = await fetchData({
         url: `${conf.authUrl}/verify`,
         method: "POST",
-        data: { phoneNumber: formRegisterData.phoneNumber, otp },
+        data: { phoneNumber: formData.phoneNumber, otp },
       });
       console.log(res);
 
@@ -126,11 +130,19 @@ const AuthModal = () => {
     }
   };
 
+  const resetFormData=()=>{
+    setFormData({
+      fullName: "",
+      gender: "",
+      phoneNumber: "",
+  })
+  }
+
   return (
     <Modal>
       {modalView === "login" && (
         <Login
-          formData={formRegisterData}
+          formData={formData}
           onChange={handleChange}
           onLogin={handleLogin}
           loading={loading}
@@ -138,7 +150,7 @@ const AuthModal = () => {
       )}
       {modalView === "register" && (
         <Register
-          formData={formRegisterData}
+          formData={formData}
           onChange={handleChange}
           onSubmit={handleRegister}
           loading={localLoading}
@@ -150,7 +162,7 @@ const AuthModal = () => {
           onOtpChange={handleOtpChange}
           onSubmitOtp={handleRegisterSubmitOtp}
           onResendOtp={handleRegister}
-          phoneNumber={formRegisterData.phoneNumber}
+          phoneNumber={formData.phoneNumber}
           resendTimer={resendTimer}
           setResendTimer={setResendTimer}
         />
@@ -161,7 +173,7 @@ const AuthModal = () => {
           onOtpChange={handleOtpChange}
           onSubmitOtp={handleLoginSubmitOtp}
           onResendOtp={handleLogin}
-          phoneNumber={formRegisterData.phoneNumber}
+          phoneNumber={formData.phoneNumber}
           resendTimer={resendTimer}
           setResendTimer={setResendTimer}
         />

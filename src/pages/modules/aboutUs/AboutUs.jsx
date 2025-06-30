@@ -7,7 +7,7 @@ import { MdOutlineStar } from "react-icons/md";
 const aboutUs = () => {
   return (
     <div className="px-2 md:px-6 lg:px-12">
-      <section className="grid grid-cols-2 grid-rows-2  md:h-screen md:min-h-[650px] gap-x-2">
+      <section className="grid grid-cols-2 grid-rows-2 gap-x-2">
         {/* Left - Image with Ellipse */}
         <div className="md:row-span-2 flex items-center justify-center relative md:py-0 ">
           <div className="relative w-full max-w-lg overflow-hidden">
@@ -31,7 +31,7 @@ const aboutUs = () => {
           </h1>
         </div>
 
-        <div className="col-span-2 md:col-span-1 text-lg sm:text-xl mt-4 leading-relaxed text-gray-700 flex flex-col items-start justify-start">
+        <div className="col-span-2 md:col-span-1 text-base sm:text-lg md:text-xl mt-4 leading-relaxed text-gray-700 flex flex-col items-start justify-start">
           <h2 className="flex md:hidden font-bold">About Us</h2>
           <p className="text-left">
             We are known for the best treatment options for leprosy, veneral

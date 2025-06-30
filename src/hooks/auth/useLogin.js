@@ -5,8 +5,7 @@ import conf from "../../config/index";
 import useFetch from "../useFetch";
 import { toast } from "react-toastify";
 import { authState } from "../../state/authenticatedState/authenticatedState";
-import { useAuth } from "../../context/AuthContext";
-
+ 
 const useLogin = () => {
   const [fetchData] = useFetch();
   const navigate = useNavigate();
@@ -57,8 +56,7 @@ const useLogin = () => {
       
       if (res.success) {
         localStorage.removeItem("token");
-        sessionStorage.removeItem("token");
-
+        sessionStorage.removeItem("token"); 
         if (rememberMe) {
           localStorage.setItem("token", res.accessToken);
         } else {
@@ -68,6 +66,7 @@ const useLogin = () => {
         toast.success(res?.message);
         setUserInfo({
           isAuthenticated: true,
+          user: res.user,
         });
       } else {
         toast.error(res.message);
