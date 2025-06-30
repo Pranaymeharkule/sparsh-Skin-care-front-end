@@ -22,7 +22,7 @@ const aboutUs = () => {
           </div>
         </div>
 
-        <div className="max-w-xl mx-auto text-left md:mt-28 flex flex-col justify-center md:justify-end">
+        <div className="max-w-xl text-left md:mt-28 flex flex-col justify-center md:justify-end">
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-semibold text-black">
             Welcome To
           </h2>

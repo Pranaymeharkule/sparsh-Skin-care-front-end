@@ -8,7 +8,7 @@ const DoctorProfilePage = () => {
     <img
       src="/image5.png" // Replace with actual image path
       alt="Dr. Harshal Rewatkar"
-      className="w-full h-auto max-h-[500px] object-cover   rounded-xl"
+      className="w-full h-auto max-h-[500px] object-cover rounded-xl"
     />
   </div>
 

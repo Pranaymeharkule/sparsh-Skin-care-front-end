@@ -1,9 +1,7 @@
-
+import React from 'react'
 import { MdKeyboardArrowLeft } from "react-icons/md";
 import { FaPenToSquare } from "react-icons/fa6";
-
-import ProfilePhoto from "../../assets/ProfilePhoto.jpg";
-
+import ProfilePhoto from "../../../assets/ProfilePhoto.jpg"
 export default function MyProfile() {
   return (
     <div className="min-h-screen w-full flex-col flex justify-center items-center px-4 py-8">

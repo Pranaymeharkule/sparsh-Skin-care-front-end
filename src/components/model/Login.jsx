@@ -2,7 +2,12 @@ import React from "react";
 import { IoIosCloseCircleOutline } from "react-icons/io";
 import { useAuth } from "../../context/AuthContext";
 
-export default function Login() {
+export default function Login({
+  onChange,
+  formData,
+  onLogin,
+  loading,
+}) {
   const { closeAuthModal, openAuthModal } = useAuth();
 
   return (
@@ -24,13 +29,17 @@ export default function Login() {
         <label className="block mb-2 text-left">Phone Number</label>
         <input
           type="text"
+          name="phoneNumber"
           placeholder="Enter Phone Number"
           className="w-full px-4 py-2 focus:outline-none bg-gray-100 rounded mb-4"
+          value={formData.phoneNumber}
+          onChange={onChange}
+          disabled={loading}
         />
 
         <button
           className="w-full bg-[#1E1874] cursor-pointer text-white py-2 rounded font-semibold transition mb-4"
-          onClick={() => openAuthModal("verifyOtp")}
+          onClick={onLogin}
         >
           Get OTP
         </button>

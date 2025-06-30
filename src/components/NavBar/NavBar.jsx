@@ -68,6 +68,7 @@ const Navbar = () => {
               </button>
               <button
                 className=" border border-[#1a1787] text-black rounded-xl w-full py-2 px-4 flex items-center justify-center gap-2 text-base cursor-pointer"
+                // onClick={() => openAuthModal("verifyOtp")}
                 onClick={() => openAuthModal("register")}
               >
                 SignUp
