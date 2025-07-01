@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
-import { IoIosCloseCircleOutline } from "react-icons/io";
 import { useAuth } from "../../context/AuthContext";
+import CrossCloseIcon from "../icons/bookingIcons/CrossCloseIcon";
 
 export default function VerifyOtp({
   otp,
@@ -26,7 +26,7 @@ export default function VerifyOtp({
         aria-label="Close"
         onClick={closeAuthModal}
       >
-        <IoIosCloseCircleOutline color="black" size={24} />
+        <CrossCloseIcon color="black" size={24} />
       </button>
 
       <div className="flex-1 flex flex-col justify-center text-base">

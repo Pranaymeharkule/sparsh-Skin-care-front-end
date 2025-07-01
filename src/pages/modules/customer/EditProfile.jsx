@@ -1,8 +1,9 @@
 
 import { MdKeyboardArrowLeft } from "react-icons/md";
-import { FaPenToSquare } from "react-icons/fa6";
 
-import ProfilePhoto from "../../assets/ProfilePhoto.jpg";
+
+import ProfilePhoto from "../../../assets/ProfilePhoto.jpg";
+import TextEditIcon from "../../../components/icons/profile/TextEditIcon";
 
 export default function EditProfile() {
   return (
@@ -43,7 +44,7 @@ export default function EditProfile() {
     defaultValue="Yuvraj Shelke"
     className="w-full border border-gray-300 rounded-md px-3 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm"
   />
-  <FaPenToSquare
+  <TextEditIcon
     size={16}
     className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 cursor-pointer hover:text-indigo-600"
   />
@@ -73,7 +74,7 @@ export default function EditProfile() {
     defaultValue="+91 8421-262-265"
     className="w-full border border-gray-300 rounded-md px-3 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm"
   />
-  <FaPenToSquare
+  <TextEditIcon
     size={16}
     className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 cursor-pointer hover:text-indigo-600"
   />
@@ -88,7 +89,7 @@ export default function EditProfile() {
     defaultValue="Nagpur"
     className="w-full border border-gray-300 rounded-md px-3 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm"
   />
-  <FaPenToSquare
+  <TextEditIcon
     size={16}
     className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 cursor-pointer hover:text-indigo-600"
   />

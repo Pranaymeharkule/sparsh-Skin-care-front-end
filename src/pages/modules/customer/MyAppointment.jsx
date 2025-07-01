@@ -1,13 +1,12 @@
-import { MdKeyboardArrowLeft } from "react-icons/md";
-import { IoIosCloseCircleOutline } from "react-icons/io";
-
+import LeftArrowIcon from "../../../components/icons/bookingIcons/LeftArrowIcon";
+import CrossCloseIcon from "../../../components/icons/CrossCloseIcon";
 
 export default function MyAppoinment() {
   return (
     <div className="w-full min-h-screen flex flex-col items-center justify-center bg-[#FEEDE6] px-4 py-8">
       <div className="w-full max-w-4xl">
         <div className="flex items-center mb-6">
-          <MdKeyboardArrowLeft size={40} />
+          <LeftArrowIcon size={40} />
           <h2 className="text-2xl mx-4 font-semibold">My Appointment</h2>
         </div>
       </div>
@@ -15,7 +14,7 @@ export default function MyAppoinment() {
       <div className="bg-white rounded-2xl shadow-md w-full max-w-4xl p-6 md:p-10">
         <div className="bg-[#FDD9CA] rounded-md p-4 flex justify-between items-center relative text-sm md:text-base">
           <span className="font-semibold">Appointment Details</span>
-          <IoIosCloseCircleOutline className="absolute right-4 size-8 text-xl cursor-pointer" />
+          <CrossCloseIcon className="absolute right-4  cursor-pointer" />
         </div>
 
         <div className="mt-6 w-full flex justify-center">

@@ -1,13 +1,13 @@
 
 import React from 'react';
-import { IoIosCloseCircleOutline } from 'react-icons/io';
+import CrossCloseIcon from '../icons/footerIcons/CrossCloseIcon';
 
 export default function Login() {
   return (
     <div className="w-full max-w-lg p-16 mx-auto bg-[#ffdbce] rounded-xl shadow-md min-h-[500px] relative flex flex-col">
     
       <button className="absolute top-4 right-4 text-indigo-900 hover:text-indigo-700" aria-label="Close">
-        <IoIosCloseCircleOutline size={28} />
+        <CrossCloseIcon size={28} />
       </button>
 
       <div className="flex-1 flex flex-col justify-center">

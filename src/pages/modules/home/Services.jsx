@@ -39,9 +39,10 @@ export default function Services() {
   ];
 
   return (
-    <div className="  p-4 mb-20 px-3 md:px-6 mx-12">
+    <div className="py-4 mb-20 mx-4 lg:mx-10">
       <h2 className="text-3xl font-bold text-center mb-10">Our services</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3  gap-6">
+      
+      <div className="grid grid-cols-[repeat(auto-fit,_minmax(20rem,_1fr))] gap-7 justify-center">
         {services.map((service, index) => (
           <div
             key={index}
@@ -51,13 +52,15 @@ export default function Services() {
               <img
                 src={service.image}
                 alt={service.title}
-                className="rounded-xl mb-4 w-full h-48 object-cover"
+                className="rounded-xl mb-4 w-full aspect-video object-cover"
               />
             )}
-            <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
-            <ul className="space-y-1 text-sm">
+            <h3 className="text-xl sm:text-2xl font-semibold mb-3">
+              {service.title}
+            </h3>
+            <ul className="space-y-1 text-base">
               {service.items.map((item, i) => (
-                <li key={i}>• {item}</li>
+                <li key={i}>{item}</li>
               ))}
             </ul>
           </div>

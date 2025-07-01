@@ -2,18 +2,17 @@
 import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
-import SkincareClinicPage from "../pages/modules/home/HomePage.jsx";
+import SkincareClinicPage from "../pages/modules/Home/HomePage.jsx";
 import LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
-import AboutUs from "../pages/modules/aboutUs/AboutUs.jsx";
+import AboutUs from "../pages/modules/AboutUs/AboutUs.jsx";
 import Layout from "../components/layouts/Layout.jsx";
-import DoctorProfilePage from "../pages/modules/home/DoctorDeckstop.jsx";
-import GalleryPage from "../pages/modules/home/GallaryDeckstop.jsx";
-import Services from "../pages/modules/home/Services.jsx"; 
+import GalleryPage from "../pages/modules/Home/GallaryDeckstop.jsx";
+import Services from "../pages/modules/Home/Services.jsx";
 import Contact from "../pages/modules/Contect/Contect.jsx";
-import Register from "../pages/modules/customer/Register.jsx";
-import OtpPage from '../pages/modules/customer/OtpPage.jsx'
-import MyProfile from '../pages/modules/customer/MyProfile.jsx'
-
+import ViewProfile from "../pages/modules/Profile/ViewProfile.jsx";
+import EditProfile from "../pages/modules/Profile/EditProfile.jsx";
+import BookAppoinment from "../pages/modules/BookAppoinment/BookAppoinment.jsx";
+import DoctorProfile from "../pages/modules/Doctor/DoctorDeckstop.jsx";
 const PublicRoute = () => {
   return (
     <Routes>
@@ -22,13 +21,15 @@ const PublicRoute = () => {
         <Route path="/" element={<SkincareClinicPage />} />
         <Route path="/aboutUs" element={<AboutUs />} />
         <Route path="/home" element={<LoginHomePage />} />
-        <Route path="/doctors" element={<DoctorProfilePage />} />
+        <Route path="/doctors" element={<DoctorProfile />} />
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/services" element={<Services />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/register" element={<Register />} />
-        <Route path="/otppage" element={<OtpPage />} />
-        <Route path="/myprofile" element={<MyProfile />} />
+        <Route path="/book-appoinment" element={<BookAppoinment />} />
+        <Route path="/profile">
+          <Route index element={<ViewProfile />} />
+          <Route path="edit" element={<EditProfile />} />
+        </Route>
       </Route>
 
     </Routes>

@@ -1,9 +1,8 @@
 import React from 'react';
-import { FaPhoneAlt, FaMapMarkerAlt, FaWhatsapp } from 'react-icons/fa';
-import { FiMail } from 'react-icons/fi';
-import { GrLocation } from 'react-icons/gr';
-import { HiOutlineChatBubbleLeftRight } from 'react-icons/hi2';
-import { IoCallOutline } from 'react-icons/io5';
+
+import WhatsappIcon from "../../../components/icons/contact/WhatsappIcon";
+import LocationIcon from "../../../components/icons/contact/LocationIcon";
+import DialIcon from "../../../components/icons/contact/DialIcon";
 
 export default function ContactUs() {
   return (
@@ -56,11 +55,11 @@ function Contacts() {
       <div className="mb-6 text-left text-xl w-full ">
         <h3 className="text-2xl font-bold text-black mb-2">Nagpur Branch</h3>
         <div className="flex items-start mb-1 font-semibold gap-4">
-          <IoCallOutline className="mt-1 text-[#000]" />
+          <DialIcon className="mt-1 text-[#000]" />
           <span>7387-380-010</span>
         </div>
         <div className="flex items-start gap-4 font-semibold">
-          <GrLocation className="mt-1 text-[#000]" />
+          <LocationIcon className="mt-1 text-[#000]" />
           <span>
             Reshim Bagh Chowk, Siraspeth, <br />
             Nagpur, Maharashtra 440024
@@ -71,11 +70,11 @@ function Contacts() {
       <div className="mb-6 text-left text-xl font-semibold">
         <h3 className="text-2xl font-bold text-black mb-2">Umred Branch</h3>
         <div className="flex items-start mb-1 gap-4 text-gray-800">
-          <IoCallOutline className="mt-1 text-[#000]" />
+          <DialIcon className="mt-1 text-[#000]" />
           <span>9767-970-112</span>
         </div>
         <div className="flex items-start gap-4 font-semibold">
-          <GrLocation className="mt-1 text-[#000]" />
+          <LocationIcon className="mt-1 text-[#000]" />
           <span>
             Teachers Colony, Umred, <br />
             Maharashtra 441203
@@ -91,7 +90,7 @@ function Contacts() {
           rel="noopener noreferrer"
           className="flex items-center gap-4 mx-2 text-blue-600 text-base md:text-xl underline break-all"
         >
-          <FaWhatsapp className="text-2xl text-black shrink-0" />
+          <WhatsappIcon className="text-2xl text-black shrink-0" />
           <span className="break-all">https://wa.me/000235225</span>
         </a>
       </div>

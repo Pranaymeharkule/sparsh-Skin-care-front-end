@@ -1,6 +1,6 @@
 import React from "react";
-import { IoIosCloseCircleOutline } from "react-icons/io";
 import { useAuth } from "../../context/AuthContext";
+import CrossCloseIcon from "../icons/bookingIcons/CrossCloseIcon";
 
 export default function Register({
   formData,
@@ -17,7 +17,7 @@ export default function Register({
         aria-label="Close"
         onClick={closeAuthModal}
       >
-        <IoIosCloseCircleOutline size={28} />
+        <CrossCloseIcon size={28} />
       </button>
 
       <form onSubmit={onSubmit} className="flex-1 flex flex-col justify-center text-base">
@@ -78,10 +78,10 @@ export default function Register({
           Get OTP
         </button>
 
-        <p className="text-center">
+        <p className="text-center text-sm">
           Already have an Account?{" "}
           <span
-            className="text-[#1E1874] font-bold cursor-pointer"
+            className="text-[#1E1874] font-semibold cursor-pointer"
             onClick={() => openAuthModal("login")}
           >
             Log In

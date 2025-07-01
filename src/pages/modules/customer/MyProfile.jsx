@@ -1,13 +1,15 @@
 import React from 'react'
-import { MdKeyboardArrowLeft } from "react-icons/md";
-import { FaPenToSquare } from "react-icons/fa6";
+
+
 import ProfilePhoto from "../../../assets/ProfilePhoto.jpg"
+import EditIcon from '../../../components/icons/profile/EditIcon';
+import LeftArrowIcon from '../../../components/icons/bookingIcons/LeftArrowIcon';
 export default function MyProfile() {
   return (
     <div className="min-h-screen w-full flex-col flex justify-center items-center px-4 py-8">
       <div className="w-full max-w-4xl">
         <div className="flex w-full items-center justify-start mb-6">
-          <MdKeyboardArrowLeft size={40} />
+          <LeftArrowIcon size={40} />
           <h2 className="text-2xl my-1 mx-4 font-semibold text-center">My Profile</h2>
         </div>
       </div>
@@ -23,8 +25,8 @@ export default function MyProfile() {
 
 
         <div className="absolute top-4 right-4">
-          <button className="p-2 px-4 rounded-sm bg-indigo-900 text-white hover:bg-indigo-800">
-            <FaPenToSquare size={18} />
+          <button className="p-2 px-4 rounded-md bg-indigo-900 text-white hover:bg-indigo-800">
+            <EditIcon size={18} />
           </button>
         </div>
 

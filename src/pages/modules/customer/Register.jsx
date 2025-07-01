@@ -3,7 +3,7 @@ import { IoIosCloseCircleOutline } from 'react-icons/io';
 
 export default function Register() {
   return (
-  <div className="w-full w-lg p-16 mx-auto bg-[#FFDBCE] rounded-xl shadow-md h-[500px] relative">
+  <div className="w-full  p-16 mx-auto bg-[#FFDBCE] rounded-xl shadow-md h-[500px] relative">
       <button className="absolute top-4 right-4 text-indigo-900 hover:text-indigo-700" aria-label="Close">
         <IoIosCloseCircleOutline size={28} />
       </button>
