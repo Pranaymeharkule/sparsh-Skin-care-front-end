@@ -18,7 +18,7 @@ const useLogin = () => {
     try {
       const res = await fetchData({
         method: "POST",
-        url: `${conf.authUrl}/login`,
+        url: `${conf.authUrl}/user/login`,
         data,
       });
 
@@ -50,7 +50,7 @@ const useLogin = () => {
     try {
       const res = await fetchData({
         method: "POST",
-        url: `${conf.authUrl}/verify`,
+        url: `${conf.authUrl}/user/verify`,
         data,
       });
       

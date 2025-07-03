@@ -25,21 +25,21 @@ const AuthModal = () => {
     phoneNumber: "",
   });
 
-  const handleLogin = () => {
+  const handleLogin = async() => {
     if (!formData.phoneNumber) {
       toast.error("Enter your Phone Number");
       return;
     }
-    userLogin({ phoneNumber:formData.phoneNumber });
+    await userLogin({ phoneNumber: formData.phoneNumber }); 
     openAuthModal("verifyLoginOtp");
   };
 
-  const handleLoginSubmitOtp = () => {
+  const handleLoginSubmitOtp = async() => {
     if (!formData.phoneNumber) {
       toast.error("Enter your Phone Number");
       return;
     }
-    userLoginVerifyOtp({ phoneNumber:formData.phoneNumber, otp, rememberMe });
+    await userLoginVerifyOtp({ phoneNumber:formData.phoneNumber, otp, rememberMe });
     setOtp("");
     resetFormData();
     closeAuthModal();
@@ -81,7 +81,7 @@ const AuthModal = () => {
 
     try {
       const res = await fetchData({
-        url: `${conf.authUrl}/register`,
+        url: `${conf.authUrl}/user/register`,
         method: "POST",
         data: formData,
       });
@@ -111,7 +111,7 @@ const AuthModal = () => {
     setLocalLoading(true);
     try {
       const res = await fetchData({
-        url: `${conf.authUrl}/verify`,
+        url: `${conf.authUrl}/user/verify`,
         method: "POST",
         data: { phoneNumber: formData.phoneNumber, otp },
       });
