@@ -1,7 +1,8 @@
 import React from "react";
-import { IoCallOutline } from "react-icons/io5";
-import { CiLocationOn } from "react-icons/ci";
+
 import { Link } from "react-router-dom";
+import DialIcon from "../icons/footerIcons/DialIcon";
+import LocationIcon from "../icons/footerIcons/LocationIcon";
 
 const Footer = () => {
   const navItems = [
@@ -51,11 +52,11 @@ const Footer = () => {
             <div className="mb-4">
               <h4 className="font-semibold mb-2">• Nagpur Branch</h4>
               <div className="flex items-center gap-2 not-first:mb-2">
-                <IoCallOutline className="text-base mr-1" />
+                <DialIcon className="text-base mr-1" />
                 <span>7387-380-010</span>
               </div>
               <div className="flex items-start gap-2 mb-2 ">
-                <CiLocationOn className="text-xl" />
+                <LocationIcon className="text-xl" />
                 <span>
                   Reshim Bagh Chowk, Siraspeth, <br />
                   Nagpur, Maharashtra 440024
@@ -67,11 +68,11 @@ const Footer = () => {
             <div>
               <h4 className="font-semibold mb-2">• Umred Branch</h4>
               <div className="flex items-center gap-2 mb-2 ">
-                <IoCallOutline className="text-base mr-1" />
+                <DialIcon className="text-xs mr-1" />
                 <span>9767-970-112</span>
               </div>
               <div className="flex items-start gap-2 mb-2 text-base">
-                <CiLocationOn className="text-xl" />
+                <LocationIcon className="text-xl" />
                 <span>35, Bypass Square, Vikas Colony, Umred</span>
               </div>
             </div>

@@ -31,6 +31,7 @@ const PublicRoute = () => {
           <Route path="edit" element={<EditProfile />} />
         </Route>
       </Route>
+
     </Routes>
   );
 };

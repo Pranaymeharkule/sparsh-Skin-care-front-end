@@ -4,6 +4,8 @@ import img2 from "../../../assets/home/img2.png";
 import img3 from "../../../assets/home/img3.png";
 import img4 from "../../../assets/home/img4.png";
 import { useNavigate } from "react-router-dom";
+import HomeArrowIcon from "../../../components/icons/HomeArrowIcon";
+
 
 const services = [
   {
@@ -109,12 +111,12 @@ export default function SkincareClinicPage() {
               className="bg-[#B49190] rounded-2xl max-w-80 md:max-w-full overflow-hidden text-white hover:shadow-lg transition-all"
             >
               {/* Title bar */}
-              <div className="flex justify-between px-4 pt-3">
-                <h3 className="text-xl sm:text-2xl font-semibold">
+              <div className="flex justify-between px-4 pt-7">
+                <h1 className=" py-2 sm:text-2xl font-semibold">
                   {service.title}
-                </h3>
-                <span className="text-2xl px-3 sm:text-2xl w-bold size-[32px]">
-                  ↗
+                </h1>
+                <span className="h-9 ">
+                  <HomeArrowIcon/>
                 </span>
               </div>
 

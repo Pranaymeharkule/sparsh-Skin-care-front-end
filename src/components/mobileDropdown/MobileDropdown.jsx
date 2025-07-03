@@ -1,5 +1,4 @@
-import React, { useState, useRef, useEffect } from "react";
-import { FaBars, FaTimes } from "react-icons/fa";
+import React, {  useRef, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
 const MobileDropdown = ({ setMobileMenuOpen, mobileMenuOpen, pages }) => {

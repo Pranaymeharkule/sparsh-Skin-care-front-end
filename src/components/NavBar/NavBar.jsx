@@ -3,8 +3,8 @@ import { useLocation } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import logo from "../../assets/logo.jpg";
 import AccountDropdown from "../AccountDropdown/AccountDropdown";
-import MobileDropdown from "../mobileDropdown/mobileDropdown";
 import { useAuth } from "../../context/AuthContext";
+import MobileDropdown from "../mobileDropdown/MobileDropdown";
  
 const pages = [
   { name: "Home", path: "/" },

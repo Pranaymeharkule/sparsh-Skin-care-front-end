@@ -67,3 +67,12 @@ body {
 .read-the-docs {
   color: #888;
 }
+
+
+.scroll-hide::-webkit-scrollbar {
+  display: none;
+}
+.scroll-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
