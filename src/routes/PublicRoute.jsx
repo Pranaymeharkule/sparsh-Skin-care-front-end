@@ -4,15 +4,15 @@ import { Route, Routes } from "react-router-dom";
 import Login from "../pages/auth/Login.jsx";
 import SkincareClinicPage from "../pages/modules/Home/HomePage.jsx";
 import LoginHomePage from "../pages/modules/home/loginHomePage.jsx";
-import AboutUs from "../pages/modules/AboutUs/AboutUs.jsx";
-import Layout from "../components/layouts/Layout.jsx";
-import GalleryPage from "../pages/modules/Home/GallaryDeckstop.jsx";
-import Services from "../pages/modules/Home/Services.jsx";
-import Contact from "../pages/modules/Contect/Contect.jsx";
-import ViewProfile from "../pages/modules/Profile/ViewProfile.jsx";
-import EditProfile from "../pages/modules/Profile/EditProfile.jsx";
-import BookAppoinment from "../pages/modules/BookAppoinment/BookAppoinment.jsx";
-import DoctorProfile from "../pages/modules/Doctor/DoctorDeckstop.jsx";
+import AboutUs from "../pages/modules/aboutUs/AboutUs.jsx";
+import Layout from "../components/layouts/layout.jsx";
+import GalleryPage from "../pages/modules/home/GallaryDeckstop.jsx";
+import Services from "../pages/modules/home/Services.jsx";
+import Contact from "../pages/modules/contect/Contect.jsx";
+import ViewProfile from "../pages/modules/profile/ViewProfile.jsx";
+import EditProfile from "../pages/modules/profile/EditProfile.jsx";
+import BookAppoinment from "../pages/modules/bookAppoinment/BookAppoinment.jsx";
+import DoctorProfile from "../pages/modules/doctor/DoctorDeckstop.jsx";
 const PublicRoute = () => {
   return (
     <Routes>
